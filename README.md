@@ -997,6 +997,8 @@
 
 - Hudson Rock - <https://www.hudsonrock.com/threat-intelligence-cybercrime-tools> 
 
+- Dark Radar - <https://investigation.darkradar.com/investigate>
+
 - Breach-Parse - <https://github.com/hmaverickadams/breach-parse>
 
 - Dehashed - <https://dehashed.com/>
