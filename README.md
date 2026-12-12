@@ -590,7 +590,7 @@
 
 - KnowEM - <https://knowem.com/>
 
-- User search - <https://usersearch.org>
+- User search - <https://usersearch.com/>
 
 - My Life - <https://www.mylife.com/>
 
